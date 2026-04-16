@@ -26,7 +26,11 @@ class Program
 
         Person p = new Person();
         p.Name = "Rawan";
-        p.Age = "msh h2oloko";
+        p.Age = "25";
+
+        Person p1 = new Person();
+        p1.Name = "Adel";
+        p1.Age = "18";
 
         //same as 
 

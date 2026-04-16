@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Extension Methods")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3e2fd0b3e2720d5f7a1ad681514478c874b98ca")]
 [assembly: System.Reflection.AssemblyProductAttribute("Extension Methods")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Extension Methods")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
